@@ -1,0 +1,14 @@
+D:\JWT\JWT Authentication API\DomainLayer\bin\Debug\net8.0\DomainLayer.deps.json
+D:\JWT\JWT Authentication API\DomainLayer\bin\Debug\net8.0\DomainLayer.runtimeconfig.json
+D:\JWT\JWT Authentication API\DomainLayer\bin\Debug\net8.0\DomainLayer.dll
+D:\JWT\JWT Authentication API\DomainLayer\bin\Debug\net8.0\DomainLayer.pdb
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.csproj.AssemblyReference.cache
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfoInputs.cache
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfo.cs
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.csproj.CoreCompileInputs.cache
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.dll
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\refint\DomainLayer.dll
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.pdb
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\DomainLayer.genruntimeconfig.cache
+D:\JWT\JWT Authentication API\DomainLayer\obj\Debug\net8.0\ref\DomainLayer.dll

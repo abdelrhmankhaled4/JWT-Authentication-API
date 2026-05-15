@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "i05Uo99X1z33btqmd3o5VjtnESV6+iAcg/2zXsHSrJE=",
+  "Source": "JWT Authentication API",
+  "BasePath": "_content/JWT Authentication API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
